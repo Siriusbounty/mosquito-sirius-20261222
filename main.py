@@ -7,7 +7,7 @@ as required by the competition's program/v1 format. Standard library only.
 
 import os
 
-LINE = "At 3 a.m. the mosquito swiped right on my ear — and unlike my dates, it actually showed up."
+LINE = "At 3 a.m. in my dark bedroom, the mosquito swiped right on my ear — unlike my dates, it showed up."
 
 
 def main() -> None:
